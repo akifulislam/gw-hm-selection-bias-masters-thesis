@@ -1,0 +1,1 @@
+python 3.11.18 | numpy 1.26.4 | scipy 1.13.1 | astropy 7.2.0 | h5py 3.16.0 | lal 8.0.1 | lalsim 7.0.1

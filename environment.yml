@@ -1,0 +1,16 @@
+name: multiband_2022
+channels:
+  - conda-forge
+dependencies:
+  - jupyterlab
+  - lalsuite
+  - pandas
+  - scipy[version='<1.14']
+  - python=3.11
+  - numba
+  - ipykernel
+  - matplotlib
+  - h5py
+  - astropy
+  - numpy[version='<2.0']
+prefix: /opt/homebrew/Caskroom/miniforge/base/envs/multiband_2022
