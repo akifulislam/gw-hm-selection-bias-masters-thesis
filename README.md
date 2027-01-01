@@ -59,4 +59,3 @@ Inspect `figures/`, `artifacts/table_6model_hm_bias.tex`, `artifacts/checksums_s
 
 ## Scope & Roadmap (`v1.1`)
 - **Not included in `v1.0.0`:** Tier 1 `riroriro` PN+IRS wrapper (deferred until exact return-value normalization is audited) and direct numerical-relativity `(3, ±2)` phase/amplitude verification against an equal-mass `SXS` simulation (to break the `IMRPhenomXHM` vs. `IMRPhenomHM` tie).
-- **License:** Code licensed under MIT; upstream datasets retain their respective Zenodo/LIGO licenses.
