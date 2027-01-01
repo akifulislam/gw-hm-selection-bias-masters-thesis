@@ -25,10 +25,10 @@ Across **48,120,377** distilled merging BBHs from Broekgaarden et al. (2022; `ze
 
 ## Reproducing This Study (3 Tiers)
 
-### Tier A — Zero-Download Audit (~2 min)
+### Tier A — Zero-Download Audit
 Inspect `figures/`, `artifacts/table_6model_hm_bias.tex`, `artifacts/checksums_sha256.txt`, and `PROVENANCE.md` directly in the browser.
 
-### Tier B — Fast Reproduction From Cached `.npz` Files (~5–10 min, ~2.9 GiB)
+### Tier B — Fast Reproduction From Cached `.npz` Files
 1. Clone and build the Conda environment:
    ```bash
    git clone [https://github.com/akifulislam/gw-hm-selection-bias-2022.git](https://github.com/akifulislam/gw-hm-selection-bias-2022.git)
@@ -42,7 +42,7 @@ Inspect `figures/`, `artifacts/table_6model_hm_bias.tex`, `artifacts/checksums_s
 3. Verify checksums (`shasum -a 256 -c artifacts/checksums_sha256.txt` on macOS, or `sha256sum -c` on Linux for the downloaded cache lines).
 4. Open the notebook in JupyterLab with `FORCE_REBUILD_V2 = False` and run Cells **4C**, **5B**, and **5G** to regenerate all tables and white-background PDFs.
 
-### Tier C — Full From-Scratch Rebuild (~3–6+ h, ~80 GB peak free disk)
+### Tier C — Full From-Scratch Rebuild
 1. Download `aligo_O4high.txt`, `AplusDesign.txt` (`LIGO-T2000012-v2`), and `ET-0000A-18.txt` into `data/asds/`.
 2. Download the 5 COMPAS archives (`zenodo.5651073`, ~54.2 GB) into `data/compas/` and GWTC-3 v1 files (`zenodo.5636816`, Nov 8, 2021) into `data/gwtc3/`.
 3. Run the streaming distiller (`DELETE_EXTRACTED_H5 = True`, one `.h5` extracted at a time) to populate `cache/compas_distilled/`.
