@@ -1,8 +1,8 @@
 # Higher-Mode Gravitational-Wave Selection Biases Across Six COMPAS BBH Models
 
-Quantifying **Mechanism A** (higher-mode SNR volume gain/loss) and **Mechanism B** (real O3 matched-filter search recovery loss) for binary black hole (BBH) mergers in **O4-high**, **A+ (O5)**, and **Einstein Telescope (ET-D)**, strictly restricted to literature, waveforms, and public datasets released **on or before July 2022**. That's when I was doing my Master's thesis.
+Quantifying **Mechanism A** (higher-mode SNR volume gain/loss) and **Mechanism B** (real O3 matched-filter search recovery loss) for binary black hole (BBH) mergers in **O4-high**, **A+ (O5)**, and **Einstein Telescope (ET-D)**, strictly restricted to literature, waveforms, and public datasets released **on or before July 2022**. That's when I was doing my Master's thesis. Data caches can be imported from `zenodo.25868330`.
 
-## Key Findings (`v1.0.0`)
+## Key Findings
 
 Across **48,120,377** distilled merging BBHs from Broekgaarden et al. (2022; `zenodo.5651073`, compressed to `2,939.4 MB`), **O4-high**, **A+**, and **ET-D** ($\rho_{\mathrm{th}} = 8$, baseline `w_000`, `z <= 2.49 / 4.0 / 12.0`):
 
