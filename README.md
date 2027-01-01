@@ -2,10 +2,6 @@
 
 Quantifying **Mechanism A** (higher-mode SNR volume gain/loss) and **Mechanism B** (real O3 matched-filter search recovery loss) for binary black hole (BBH) mergers in **O4-high**, **A+ (O5)**, and **Einstein Telescope (ET-D)**, strictly restricted to literature, waveforms, and public datasets released **on or before July 2022**. That's when I was doing my Master's thesis.
 
-> **Preview:** Add rendered PNG previews in `figures/` after upload:
-> `![Higher-mode selection shift heatmaps](figures/hm_32_sign_flip_heatmaps.png)`
-> `![MSSFR spread vs waveform bias](figures/mssfr_vs_waveform_bias_bracket.png)`
-
 ## Key Findings (`v1.0.0`)
 
 Across **48,120,377** distilled merging BBHs from Broekgaarden et al. (2022; `zenodo.5651073`, compressed to `2,939.4 MB`), **O4-high**, **A+**, and **ET-D** ($\rho_{\mathrm{th}} = 8$, baseline `w_000`, `z <= 2.49 / 4.0 / 12.0`):
