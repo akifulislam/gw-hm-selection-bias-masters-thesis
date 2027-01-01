@@ -1,18 +1,15 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Raw & distilled binary datasets (host on Zenodo, never in Git)
+data/
+cache/
+*.zip
+*.h5
+*.hdf5
+*.npz
+*.npy
 
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Python / Jupyter / macOS artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+repo_upload/
